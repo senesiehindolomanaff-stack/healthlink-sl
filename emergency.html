@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emergency Services - HealthLink SL</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1 class="logo"><span>+</span> HealthLink SL</h1>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="tips.html">Health Tips</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="page-hero emergency-bg">
+    <h2>Emergency Services</h2>
+    <p>Fast health information during urgent situations.</p>
+</section>
+
+<section class="detail-page">
+    <img src="images/emergency.jpg" alt="Emergency Services">
+
+    <h3>What are Emergency Services?</h3>
+    <p>
+        Emergency services provide quick support during serious health problems, accidents,
+        sudden illness, childbirth emergencies, fire incidents, or other dangerous situations.
+    </p>
+
+    <h3>Why It Is Important</h3>
+    <p>
+        In an emergency, time is very important. Knowing who to call and what to do can save lives.
+        This page helps users quickly find emergency contacts and basic steps to take while waiting for help.
+    </p>
+
+    <h3>Emergency Contacts</h3>
+    <ul>
+        <li>Ambulance: 117</li>
+        <li>Police: 019</li>
+        <li>Fire Service: 999</li>
+    </ul>
+
+    <h3>Report an Emergency</h3>
+
+    <form id="emergencyForm">
+        <label for="emergencyName">Full Name:</label><br>
+        <input type="text" id="emergencyName" required><br><br>
+
+        <label for="emergencyEmail">Email Address:</label><br>
+        <input type="email" id="emergencyEmail" required><br><br>
+
+        <label for="emergencyLocation">Location:</label><br>
+        <input type="text" id="emergencyLocation" required><br><br>
+
+        <label for="emergencyMessage">Describe Emergency:</label><br>
+        <textarea id="emergencyMessage" rows="5" required></textarea><br><br>
+
+        <button type="submit">Report Emergency</button>
+    </form>
+</section>
+
+<footer>
+    <p>&copy; 2026 HealthLink SL. All rights reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
